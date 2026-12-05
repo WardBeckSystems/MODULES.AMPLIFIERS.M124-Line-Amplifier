@@ -19,7 +19,7 @@
    "M124/PINOUTS/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL - ISS 1.pinout.json",
    "M124/PINOUTS/1968 - 124-09-001 - CONNECTOR WIRING - DRN C.S. O'CONNELL.pinout.json"
   ],
-  "sheet": "Engineering/RTO-144/M124/M124.rto144.json",
+  "sheet": "WBSps.ca/Github.WardBeckSystems/MODULES/AMPLIFIERS/MODULES.AMPLIFIERS.M124-Line-Amplifier/PINOUTS/M124.rto144.json",
   "sheet_agrees": "13 of 13"
  },
  "pins": [
